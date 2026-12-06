@@ -1,318 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Privacy Policy</title>
-
+<meta name="color-scheme" content="light dark">
+<title>ZipFlow Privacy Policy</title>
 <style>
-
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial;
-    line-height: 1.6;
-    padding: 24px;
-    color:#222;
-}
-
-h1 {
-    font-size:30px;
-}
-
-h2 {
-    margin-top:30px;
-    font-size:22px;
-}
-
-p,li {
-    font-size:16px;
-}
-
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { max-width: 800px; margin: 0 auto; padding: 24px 20px 40px; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; color: #222; background: #fff; overflow-wrap: anywhere; }
+h1 { font-size: 30px; line-height: 1.25; }
+h2 { margin-top: 30px; font-size: 22px; line-height: 1.35; }
+h3 { font-size: 18px; }
+p, li { font-size: 16px; }
+ul { padding-inline-start: 24px; }
+a { color: #005ac7; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.updated { color: #555; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #8ec1ff; } .updated { color: #bbb; } }
+@media (max-width: 360px) { body { padding: 18px 16px 32px; } h1 { font-size: 27px; } }
 </style>
-
 </head>
-
-
 <body>
-
-
+<main>
 <h1>Privacy Policy</h1>
+<p class="updated">Last Updated: December 6, 2026</p>
 
-<!--<p>-->
-<!--Last Updated: October 11, 2026-->
-<!--</p>-->
+<h2>1. About This Policy</h2>
+<p>This policy describes how ZipFlow handles information when you use its iOS file, archive, media, PDF, sharing, and security tools. It describes the current application, not optional advertising or analytics services that might be added in the future.</p>
+<p>ZipFlow does not require a ZipFlow account. We do not operate a cloud service that receives your files for processing. The app does not include Firebase Analytics, Adjust, advertising SDKs, or a third-party crash-reporting SDK, and does not use an advertising identifier or track you across other companies' apps or websites.</p>
 
+<h2>2. Files and Information Stored on Your Device</h2>
+<p>When you import a file or select photos or videos, ZipFlow copies the selected content into its own workspace. Archive creation and extraction, supported media conversion and compression, PDF processing, and document previews are performed on your device. The app necessarily reads and processes the content you select to carry out these operations; this does not mean the developer receives it.</p>
+<p>The app stores local file metadata, such as names, identifiers, types, sizes, and import times; task records, such as operation settings, progress, status, output locations, and error information; and preferences, such as onboarding completion and the trial-reminder setting. Temporary previews, processing outputs, or shared-inbox files may also be created. These records are not sent to an analytics server.</p>
+<p>Imported originals in Photos, Files, or another provider are not deleted simply because you import or process them. A provider you choose, including iCloud Drive or another cloud document provider, may separately store or synchronize its original files. iOS device backups may include eligible app data according to your system settings; ZipFlow does not provide its own cloud backup or synchronization service.</p>
 
-<h2>1. Introduction</h2>
-
-<p>
-Your privacy is important to us.
-This Privacy Policy explains how ZipFlow ("Application", "we", "us", or "our") collects, uses, protects, and handles information when you use our mobile application.
-</p>
-
-<p>
-By downloading, installing, or using ZipFlow, you agree to the practices described in this Privacy Policy.
-</p>
-
-
-
-<h2>2. Information We Collect</h2>
-
-
-<h3>2.1 Files and Documents</h3>
-
-<p>
-ZipFlow is designed to process files locally on your device.
-</p>
-
-<p>
-We do not upload, store, or access your personal files, documents, photos, videos, or archives.
-</p>
-
-<p>
-Files selected by you are processed only to provide requested features such as compression, extraction, preview, or sharing.
-</p>
-
-
-
-<h3>2.2 Device Information</h3>
-
-<p>
-We may collect limited technical information automatically, such as:
-</p>
-
+<h2>3. Sharing, Wi-Fi Transfer, and Extensions</h2>
 <ul>
-
-<li>Device model</li>
-
-<li>Operating system version</li>
-
-<li>Application version</li>
-
-<li>Crash information</li>
-
-<li>Basic usage statistics</li>
-
+<li><strong>Sharing and export:</strong> when you choose Share, AirDrop, Save to Photos, or Save to Files, the selected content is passed to Apple's system interface or the app, destination, or provider you select. That recipient's handling of the exported copy is outside ZipFlow's control.</li>
+<li><strong>Wi-Fi transfer:</strong> starting a transfer makes the selected file, or a temporary ZIP of multiple files, available from your device through a local HTTP link and QR code. A receiving device uses that link to download the content directly over the local network. The connection exposes network information, including local IP addresses, and the link includes a file name and access token. It is not routed through a ZipFlow relay server.</li>
+<li><strong>Local-network confidentiality:</strong> this HTTP transfer is not encrypted in transit. Anyone able to reach the sender and obtain the active link may download its content. Use a trusted network, keep the link private, and stop sharing when finished. Password-protect sensitive files before transferring them if appropriate.</li>
+<li><strong>QR scanning:</strong> camera access is used to recognize transfer QR codes. The app does not upload camera images to us for recognition.</li>
+<li><strong>Action extensions:</strong> Compress as ZIP and Copy to ZipFlow receive only the content you share to them. They stage files in a shared on-device container so the main app can import the successful result when it opens.</li>
 </ul>
 
+<h2>4. Subscriptions and Apple Services</h2>
+<p>Purchases, billing, introductory-offer eligibility, and subscription restoration are handled by Apple through StoreKit and the App Store. ZipFlow receives product information and transaction or entitlement information needed to verify access, including subscription status, expiry, and revocation information. It refreshes entitlement status at launch, on foreground entry, and after relevant transaction changes, and keeps a local status record. A saved preference or trial eligibility alone does not grant a subscription.</p>
+<p>We do not receive your payment card number or Apple Account password. Apple's processing of purchases and its own device diagnostics is governed by Apple's policies and your Apple settings. ZipFlow does not automatically send us device-model, usage-statistics, or crash-report telemetry.</p>
 
-<p>
-This information is used to improve application stability and user experience.
-</p>
+<h2>5. Passwords, Vault, and Biometrics</h2>
+<p>App-lock password verification uses a salted, one-way password derivation rather than storing your plaintext password. Security settings and a device-bound vault key are stored using the iOS Keychain. Biometric authentication is performed by Apple's LocalAuthentication framework; ZipFlow receives an authentication result, not your Face ID or Touch ID template.</p>
+<p>App Lock controls access to the app. It does not encrypt every ordinary workspace file. The private vault separately encrypts its stored copies using authenticated encryption. Creating an encrypted vault copy does not automatically erase an unencrypted original. The separate File Encryption tool creates a password-protected ZIP intended for compatible archive applications; passwords used for processing are not saved in task records.</p>
+<p>No security measure is an absolute guarantee. Keep independent backups and protect your device and passwords. We do not hold a recovery copy of your vault key or app password and cannot recover files when the necessary key or access credentials are lost.</p>
 
-
-
-<h3>2.3 Subscription Information</h3>
-
-<p>
-If you purchase premium features, payments are processed by Apple through the App Store.
-</p>
-
-<p>
-We do not collect or store your payment card information.
-</p>
-
-
-
-<h2>3. How We Use Information</h2>
-
-
-<p>
-We may use collected information for the following purposes:
-</p>
-
-
+<h2>6. Permissions and Reminders</h2>
+<p>ZipFlow uses system access only for the feature you choose:</p>
 <ul>
-
-<li>
-Provide and maintain application functionality.
-</li>
-
-<li>
-Improve performance and user experience.
-</li>
-
-<li>
-Fix technical issues and crashes.
-</li>
-
-<li>
-Manage subscription-related features.
-</li>
-
-<li>
-Comply with legal requirements.
-</li>
-
+<li>Files and photo selection: import the items you choose through system pickers.</li>
+<li>Photo-library additions: save supported output to Photos when you request it.</li>
+<li>Local network and camera: direct Wi-Fi transfers and transfer-code scanning.</li>
+<li>Face ID or Touch ID: biometric access when enabled and available.</li>
+<li>Notifications: an optional, locally scheduled trial-expiry reminder.</li>
 </ul>
-
-
-
-<h2>4. File Processing and Storage</h2>
-
-
-<p>
-Your files remain stored on your device.
-</p>
-
-
-<p>
-ZipFlow does not transmit your files to our servers because file processing is performed locally whenever possible.
-</p>
-
-
-<p>
-You are responsible for maintaining backups of important files.
-</p>
-
-
-
-<h2>5. Third-Party Services</h2>
-
-
-<p>
-We may use third-party services to improve application functionality, analytics, and subscription management.
-</p>
-
-
-<p>
-These services may include:
-</p>
-
-
-<ul>
-
-<li>
-Apple App Store / StoreKit
-</li>
-
-<li>
-Firebase Analytics (if enabled)
-</li>
-
-<li>
-Adjust attribution services (if enabled)
-</li>
-
-</ul>
-
-
-<p>
-These third-party providers may process information according to their own privacy policies.
-</p>
-
-
-
-<h2>6. Advertising and Tracking</h2>
-
-
-<p>
-If advertising or attribution services are enabled, certain device information or identifiers may be collected for measurement and advertising purposes.
-</p>
-
-
-<p>
-You may manage tracking permissions through your device settings.
-</p>
-
-
-
-<h2>7. Data Security</h2>
-
-
-<p>
-We take reasonable measures to protect information handled by the Application.
-</p>
-
-
-<p>
-However, no electronic transmission or storage method can be guaranteed to be completely secure.
-</p>
-
-
-
-<h2>8. Children's Privacy</h2>
-
-
-<p>
-ZipFlow is not intended for children under the age required by applicable laws without parental supervision.
-</p>
-
-
-<p>
-We do not knowingly collect personal information from children.
-</p>
-
-
-
-<h2>9. Your Rights</h2>
-
-
-<p>
-Depending on your location, you may have rights regarding your personal information, including:
-</p>
-
-
-<ul>
-
-<li>
-Accessing your information.
-</li>
-
-<li>
-Requesting deletion of information.
-</li>
-
-<li>
-Restricting certain processing activities.
-</li>
-
-<li>
-Managing tracking preferences.
-</li>
-
-</ul>
-
-
-
-<h2>10. Changes to This Privacy Policy</h2>
-
-
-<p>
-We may update this Privacy Policy from time to time.
-</p>
-
-
-<p>
-When changes are made, we will update the "Last Updated" date at the top of this page.
-</p>
-
-
-<p>
-Your continued use of ZipFlow after changes means you accept the updated Privacy Policy.
-</p>
-
-
-
-<h2>11. Contact Us</h2>
-
-
-<p>
-If you have questions or concerns regarding this Privacy Policy, please contact us:
-</p>
-
-
-<p>
-
-Email:
-
-980095936@gmail.com
-
-</p>
-
-
+<p>The trial-reminder preference defaults to on, but it does not grant notification permission. A reminder is scheduled only when a qualifying free-trial transaction is verified, the preference is on, iOS notification authorization permits it, and the scheduled reminder time has not passed. Delivery is controlled by iOS and is not guaranteed. Turning the preference off removes the app's trial reminder; you may also change permission in iOS Settings. The reminder can show subscription-expiry information on your lock screen according to your notification-preview settings.</p>
+
+<h2>7. Websites and Support Contact</h2>
+<p>Opening this policy, the user agreement, or an external link makes a network request to the relevant website. The policy and agreement are hosted on GitHub Pages; the hosting provider necessarily handles connection information such as your IP address and request details under its own policies. These two pages do not embed analytics, ads, or third-party tracking scripts.</p>
+<p>If you email us, we receive your email address, message, and any attachments you choose to send through our email provider. We use that correspondence to respond and address the issue, and retain it only as reasonably needed for support, resolving disputes, or legal obligations. Do not send passwords or sensitive files unless you intend to disclose them.</p>
+
+<h2>8. Retention, Deletion, and Your Choices</h2>
+<p>Workspace files and task records remain locally until removed by an available app operation or by removing the app and its data through iOS. Some in-app operations are premium features. You can still use iOS controls to remove the app and its sandbox data. Offloading an app is different from deleting it and may retain its documents. Deleting a local copy does not delete an original, an exported copy, a recipient's download, or a system backup.</p>
+<p>iOS may retain Keychain items after app removal. ZipFlow has a fresh-installation check that clears prior app-lock settings and the old vault key when it detects a reinstall without retained vault data. App removal is not a guarantee that every Keychain item, backup, or Apple purchase record is immediately erased. Device-bound vault keys may not be available after reinstall, device replacement, or restore; encrypted backups alone may be unusable without the key. Deleting the app does not cancel an Apple subscription.</p>
+<p>We do not have a server-side copy of your local workspace to inspect, export, or delete on your behalf. Depending on applicable law, you may have rights to request access, correction, deletion, or other handling of personal information you have provided to us, such as support correspondence. Contact us to exercise those rights. Apple, a file provider, or a sharing recipient handles requests concerning information held by that party.</p>
+
+<h2>9. Children and Policy Changes</h2>
+<p>ZipFlow is a general-purpose utility and does not knowingly collect children's personal information through a developer-operated account or analytics service. If you believe a child has sent personal information to us, contact us so we can address it under applicable law.</p>
+<p>We may update this policy when app behavior or applicable requirements change. The date above identifies the latest revision. Where required, we will provide additional notice or obtain consent; publishing an update does not replace any consent required by law.</p>
+
+<h2>10. Contact</h2>
+<p>For privacy questions or requests, email <a href="mailto:980095936@gmail.com">980095936@gmail.com</a>.</p>
+<p>Related document: <a href="terms.html">Terms of Use</a>.</p>
+</main>
 </body>
-
 </html>
